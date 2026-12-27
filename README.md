@@ -1,12 +1,12 @@
 # HookLoop
 
-A broad video skill for Claude. Describe the video you want. Claude writes it, designs it, builds the sound and renders the MP4.
+A broad video skill for Claude. Describe the video you want. Claude writes it, designs it, builds the scenes and renders a finished video.
 
 ![HookLoop cover](media/cover.jpg)
 
 ![Three videos made with the same skill](media/preview.gif)
 
-Full demos with sound: [three topics](media/demo-three-topics.mp4), [Bengali reel](media/demo-bengali.mp4)
+Full demos with sound: [three topics](media/demo-three-topics.mp4), [Bengali reel](media/demo-bengali.mp4).
 
 ## What it makes
 
@@ -27,7 +27,7 @@ You need Claude with code execution or Claude Code, Node 22 or newer, and FFmpeg
 
 ## Get it
 
-The skill costs $3, one payment, for personal and client work. It is coming to Gumroad, and the link will be here.
+The skill costs $3, one payment, for personal and client work. [Get HookLoop on Gumroad](https://smallfactoryadmin.gumroad.com/l/hookloop)
 
 This repository holds demos only, not the skill itself.
 
